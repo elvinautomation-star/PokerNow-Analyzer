@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output files (keep test files starting with 2)
+3*.csv
+3*.txt
+poker_analysis*.csv
+poker_analysis*.txt
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
